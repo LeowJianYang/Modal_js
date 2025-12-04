@@ -1,0 +1,22 @@
+{
+  "name": "@leowjy/modal_js",
+  "version": "1.0.0",
+  "description": "A reusable modal component for react applications.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup"
+  },
+    "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "license": "MIT"
+}
