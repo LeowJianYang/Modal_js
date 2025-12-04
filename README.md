@@ -44,6 +44,7 @@ A customizable button component with multiple styles.
 
 ```tsx
 import { SelfButton } from '@leowjy/modal_js';
+import '@leowjy/modal_js/dist/index.css';
 
 function App() {
   return (
@@ -85,6 +86,7 @@ A flexible modal component with support for single and multi-page content.
 ```tsx
 import { useState } from 'react';
 import { ModalForm, SelfButton } from '@leowjy/modal_js';
+import '@leowjy/modal_js/dist/index.css';
 
 function App() {
   const [isOpen, setIsOpen] = useState(false);
@@ -118,6 +120,7 @@ Use the `ModalForm.Page` component to create multi-step modals:
 ```tsx
 import { useState } from 'react';
 import { ModalForm, SelfButton } from '@leowjy/modal_js';
+import '@leowjy/modal_js/dist/index.css'; 
 
 function App() {
   const [isOpen, setIsOpen] = useState(false);
@@ -190,6 +193,7 @@ Enable users to edit the modal title inline by double-clicking or using the edit
 ```tsx
 import { useState } from 'react';
 import { ModalForm, SelfButton } from '@leowjy/modal_js';
+import '@leowjy/modal_js/dist/index.css';
 
 function App() {
   const [isOpen, setIsOpen] = useState(false);
@@ -231,13 +235,12 @@ The `SelfButton` component supports four button types:
 
 This package includes TypeScript definitions. Import types as needed:
 
-```tsx
-import type { ButtonProps, ModalFormProps } from '@leowjy/modal_js/dist/utilities/ButtonCompo';
-```
-
 ## Styling
 
-The components come with default styling. The CSS is automatically imported when you use the components.
+The components come with default styling. Please import CSS when you use the components or you can create your own style.
+```tsx
+import '@leowjy/modal_js/dist/index.css';
+```
 
 ## License
 
@@ -257,6 +260,9 @@ This project is licensed under the **MIT License** - see the [LICENSE.md](LICENS
 ---
 
 ## Changelog
+
+### 1.1.1 (Fix/README)
+- Change CSS Styling Issues
 
 ### 1.1.0
 - **New Feature**: Editable Title
