@@ -1,7 +1,11 @@
 {
   "name": "@leowjy/modal_js",
-  "version": "1.1.1",
+  "version": "1.2.1",
   "description": "A reusable modal component for react applications.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeowJianYang/Modal_js.git"
+  },
   "main": "dist/index.cjs",
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
